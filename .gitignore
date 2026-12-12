@@ -1,0 +1,60 @@
+# ===== Binary artifacts (quá lớn / không nên version-control) =====
+*.ipa
+*.apk
+*.xapk
+*.apks
+*.dex
+*.so
+*.o
+*.a
+*.dll
+*.exe
+*.jar
+
+# ===== Build output =====
+build/base_extract/
+build/re/
+build/native_arm64/
+build/base-merged.apk
+build/*.apk
+build/mod_v5_work/dex_out/
+build/mod_v5_work/java_src/
+
+# ===== Toolchain & third-party binaries trong tools/ (giữ lại *.py) =====
+tools/android-34/
+tools/cmake-3.30.5-windows-x86_64/
+tools/Il2CppDumper/
+tools/Il2CppDumper.zip
+tools/ninja.exe
+tools/7zr.exe
+tools/APKEditor.jar
+
+# ===== Khoá ký & bí mật — TUYỆT ĐỐI không commit =====
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+vortex_auth.db
+*.db
+*.sqlite3
+
+# ===== Metadata git lồng trong thư viện third-party =====
+.git.disabled/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

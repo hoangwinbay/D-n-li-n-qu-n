@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dự án Liên Quân — Lấy Key Kích Hoạt</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <a class="back-link" href="index.html">← Quay lại Hub</a>
+      <h1>Cổng Cấp Key Ngày</h1>
+      <p class="subtitle">Key miễn phí tự động hết hạn lúc 23:59:59 mỗi ngày</p>
+    </header>
+
+    <section class="card">
+      <div class="step-box">
+        <label class="checkbox-row">
+          <input type="checkbox" id="turnstile-sim" />
+          <span>Xác minh không phải robot (Turnstile slot)</span>
+        </label>
+        <button class="btn primary full" id="btn-start-key">Bắt Đầu Lấy Key (Bước 1/2)</button>
+      </div>
+
+      <div class="step-box hidden" id="step2-box">
+        <p class="info">Đã hoàn thành bước 1. Nhấn tiếp để xác nhận bước 2 và nhận key.</p>
+        <button class="btn accent full" id="btn-step2">Hoàn Thành Bước 2/2</button>
+      </div>
+
+      <div class="step-box hidden" id="result-box">
+        <p class="info">Key của bạn đã sẵn sàng:</p>
+        <div class="key-display" id="issued-key">---</div>
+        <button class="btn primary full" id="btn-copy-key">Sao Chép Key</button>
+      </div>
+
+      <p class="status-msg" id="key-msg"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

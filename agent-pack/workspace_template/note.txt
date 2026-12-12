@@ -1,0 +1,28 @@
+# TRẠNG THÁI JAILBREAK IPHONE 8 SAU KHI BỊ RESET & CÁCH JAILBREAK LẠI
+
+## 1. Máy có còn Jailbreak không?
+**KHÔNG — hiện tại máy đã mất Jailbreak hoàn toàn và trở về iOS gốc.**
+
+- Trên iPhone 8 (iOS 15/16), các bản jailbreak (**Dopamine**, **palera1n**) đều không tồn tại vĩnh viễn sau khi reset.
+- Khi người thân bấm xóa máy / reset và các app như **Sileo / Zebra / TrollStore** biến mất hết, toàn bộ môi trường jailbreak và tweak (kể cả AppSync) đã bị gỡ bỏ.
+
+---
+
+## 2. Có Jailbreak lại được không?
+**CÓ — Jailbreak lại được 100%, không lo bị Apple khóa phiên bản.**
+
+Lý do: iPhone 8 chạy chip **A11 Bionic** có lỗ hổng phần cứng **checkm8** (Apple không thể vá bằng cập nhật iOS), nên dù máy đang ở **bất kỳ bản iOS 16 nào (kể cả 16.7.10 mới nhất)** vẫn jailbreak lại được:
+
+### Kiểm tra phiên bản iOS hiện tại (`Cài đặt → Cài đặt chung → Giới thiệu → Phiên bản iOS`):
+1. **Nếu máy đang ở `iOS 15.0 – 16.6.1`:**
+   - Rất dễ: Dùng **Sideloadly** (đang có sẵn trên máy Windows của bạn) cài file **Dopamine `.ipa`** hoặc **TrollStore** vào iPhone 8 → mở app bấm **Jailbreak** là có lại **Sileo** ngay.
+2. **Nếu máy đang ở `iOS 16.7 – 16.7.10`:**
+   - Dùng **palera1n** (tạo 1 USB boot Linux **palen1x** cắm vào máy tính, đưa iPhone 8 vào chế độ DFU rồi chạy palera1n là có lại **Sileo**).
+   - **Lưu ý quan trọng cho iPhone 8 chạy palera1n:** Trước khi jailbreak, **không đặt mật mã mở khóa / Touch ID** (nếu đã lỡ đặt sau khi reset thì phải tắt hoặc reset lại một lần nữa rồi mới chạy palera1n, vì A11 trên iOS 16 không hỗ trợ SEP passcode với palera1n).
+
+---
+
+## 3. Trong lúc chưa Jailbreak lại, có test được file IPA không?
+**CÓ.** Máy Windows của bạn đã có sẵn **Sideloadly** (`C:\Users\MD15\AppData\Local\Sideloadly`) và **Apple Mobile Device Service** đang chạy.
+- Bạn vẫn có thể dùng **Sideloadly** + một **Apple ID miễn phí** để cài trực tiếp file `.ipa` lên iPhone 8 chưa jailbreak để test (hạn dùng 7 ngày/lần cài, tối đa 3 app).
+- Khi nào bạn jailbreak lại (có Sileo + AppSync/TrollStore) thì cài `.ipa` vĩnh viễn và biên dịch `.dylib` trực tiếp trên iPhone 8 được bình thường.
